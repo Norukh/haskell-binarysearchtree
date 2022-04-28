@@ -50,5 +50,4 @@ fromList [] = Leaf
 fromList xs = foldr insert Leaf xs
 
 merge :: Ord a => T a -> T a -> T a
-merge = undefined
-
+merge x y = foldr insert x (toList y)
